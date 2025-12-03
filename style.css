@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+:root {
+  --x: 10rem;
+  --y: 10rem;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  z-index: 10;
+}
+
+.start {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 1s ease;
+}
+
+button {
+  padding: 1rem 2rem;
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  font-family: "Courier New", monospace;
+  font-size: 1.25rem;
+  cursor: pointer;
+  letter-spacing: 2px;
+}
+
+button:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+video {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.spotlight {
+  background: radial-gradient(15rem at var(--x) var(--y), transparent 10%,rgba(0, 0, 0, 0.95) 60%
+  );
+  z-index: 5;
+}
